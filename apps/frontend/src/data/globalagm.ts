@@ -1,0 +1,340 @@
+import type { Product } from "./products";
+
+export const globalAgmProducts: Product[] = [
+  {
+    id: 60,
+    images: [
+      "/PRODUCTOS/GLOBAL/AGM/AGM-50-L1/AGM_0003s_0037_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-50-L1/AGM_0003s_0038_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-50-L1/AGM_0003s_0034_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-50-L1/AGM_0003s_0035_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-50-L1/AGM_0003s_0036_Grupo 2.jpg",
+    ],
+    specsImage: "/PRODUCTOS/GLOBAL/AGM/AGM-50-L1/MedidasAGM50L1.webp",
+    sku: "GLOBAL AGM L1",
+    specs: "12V • 50Ah • 560A CCA",
+    price: 1150,
+    oldPrice: 1200,
+    title: "GLOBAL AGM L1",
+    titleParts: { brand: "GLOBAL AGM", model: "L1" },
+    description: `Batería AGM con fibra de vidrio absorbente, ideal para vehículos premium, Start-Stop exigente y alto consumo eléctrico.`,
+    badges: ["18 meses de garantía", "OE Quality", "Start Stop", "Hecho en Corea"],
+    breadcrumbs: "GLOBAL AGM • AGM • GLOBAL AGM L1",
+    specsGroups: [
+      {
+        group: "Información técnica",
+        rows: [
+          { label: "Tecnología", value: "AGM" },
+          { label: "Grupo", value: "L1" },
+          { label: "N° de placas", value: "11" },
+        ],
+      },
+      {
+        group: "Normativa",
+        rows: [
+          { label: "Amperaje (C20)", value: "50 Ah" },
+          { label: "CCA (SAE)", value: "560 A" },
+          { label: "RC", value: "80" },
+        ],
+      },
+      {
+        group: "Dimensiones y peso",
+        rows: [
+          { label: "Largo", value: "20.6 cm" },
+          { label: "Ancho", value: "17.5 cm" },
+          { label: "Altura", value: "19 cm" },
+          { label: "Peso", value: "15 kg" },
+        ],
+      },
+    ],
+    pdfUrl: "/PDF/GLOBAL/AGM/AGM L1.pdf",
+  },
+  {
+    id: 61,
+    images: [
+      "/PRODUCTOS/GLOBAL/AGM/AGM-60-L2/AGM_0003s_0030_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-60-L2/AGM_0003s_0031_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-60-L2/AGM_0003s_0029_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-60-L2/AGM_0003s_0028_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-60-L2/AGM_0003s_0027_Grupo 2.jpg",
+    ],
+    specsImage: "/PRODUCTOS/GLOBAL/AGM/AGM-60-L2/MedidasAGM60L2.webp",
+    sku: "GLOBAL AGM L2",
+    specs: "12V • 60Ah • 640A CCA",
+    price: 1250,
+    oldPrice: 1300,
+    title: "GLOBAL AGM L2",
+    titleParts: { brand: "GLOBAL AGM", model: "L2" },
+    description: `Batería AGM con fibra de vidrio absorbente, ideal para vehículos premium, Start-Stop exigente y alto consumo eléctrico.`,
+    badges: ["18 meses de garantía", "OE Quality", "Start Stop", "Hecho en Corea"],
+    breadcrumbs: "GLOBAL AGM • AGM • GLOBAL AGM L2",
+    specsGroups: [
+      {
+        group: "Información técnica",
+        rows: [
+          { label: "Tecnología", value: "AGM" },
+          { label: "Grupo", value: "L2" },
+          { label: "N° de placas", value: "13" },
+        ],
+      },
+      {
+        group: "Normativa",
+        rows: [
+          { label: "Amperaje (C20)", value: "60 Ah" },
+          { label: "CCA (SAE)", value: "640 A" },
+          { label: "RC", value: "100" },
+        ],
+      },
+      {
+        group: "Dimensiones y peso",
+        rows: [
+          { label: "Largo", value: "24.2 cm" },
+          { label: "Ancho", value: "17.5 cm" },
+          { label: "Altura", value: "19 cm" },
+          { label: "Peso", value: "17.5 kg" },
+        ],
+      },
+    ],
+    pdfUrl: "/PDF/GLOBAL/AGM/AGM L2.pdf",
+  },
+  {
+    id: 62,
+    images: [
+      "/PRODUCTOS/GLOBAL/AGM/AGM-70-L3/AGM_0003s_0023_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-70-L3/AGM_0003s_0024_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-70-L3/AGM_0003s_0022_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-70-L3/AGM_0003s_0021_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-70-L3/AGM_0003s_0020_Grupo 2.jpg",
+    ],
+    specsImage: "/PRODUCTOS/GLOBAL/AGM/AGM-70-L3/MedidaAGM70L3.webp",
+    sku: "GLOBAL AGM L3",
+    specs: "12V • 70Ah • 760A CCA",
+    price: 1350,
+    oldPrice: 1400,
+    title: "GLOBAL AGM L3",
+    titleParts: { brand: "GLOBAL AGM", model: "L3" },
+    description: `Batería AGM con fibra de vidrio absorbente, ideal para vehículos premium, Start-Stop exigente y alto consumo eléctrico.`,
+    badges: ["18 meses de garantía", "OE Quality", "Start Stop", "Hecho en Corea"],
+    breadcrumbs: "GLOBAL AGM • AGM • GLOBAL AGM L3",
+    specsGroups: [
+      {
+        group: "Información técnica",
+        rows: [
+          { label: "Tecnología", value: "AGM" },
+          { label: "Grupo", value: "L3" },
+          { label: "N° de placas", value: "15" },
+        ],
+      },
+      {
+        group: "Normativa",
+        rows: [
+          { label: "Amperaje (C20)", value: "70 Ah" },
+          { label: "CCA (SAE)", value: "760 A" },
+          { label: "RC", value: "120" },
+        ],
+      },
+      {
+        group: "Dimensiones y peso",
+        rows: [
+          { label: "Largo", value: "27.8 cm" },
+          { label: "Ancho", value: "17.5 cm" },
+          { label: "Altura", value: "19 cm" },
+          { label: "Peso", value: "20.3 kg" },
+        ],
+      },
+    ],
+    pdfUrl: "/PDF/GLOBAL/AGM/AGM L3.pdf",
+  },
+  {
+    id: 63,
+    images: [
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-L4/AGM_0003s_0015_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-L4/AGM_0003s_0017_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-L4/AGM_0003s_0020_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-L4/AGM_0003s_0014_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-L4/AGM_0003s_0016_Grupo 2.jpg",
+    ],
+    specsImage: "/PRODUCTOS/GLOBAL/AGM/AGM-80-L4/MedidaAGM80L4.webp",
+    sku: "GLOBAL AGM L4",
+    specs: "12V • 80Ah • 800A CCA",
+    price: 1450,
+    oldPrice: 1500,
+    title: "GLOBAL AGM L4",
+    titleParts: { brand: "GLOBAL AGM", model: "L4" },
+    description: `Batería AGM con fibra de vidrio absorbente, ideal para vehículos premium, Start-Stop exigente y alto consumo eléctrico.`,
+    badges: ["18 meses de garantía", "OE Quality", "Start Stop", "Hecho en Corea"],
+    breadcrumbs: "GLOBAL AGM • AGM • GLOBAL AGM L4",
+    specsGroups: [
+      {
+        group: "Información técnica",
+        rows: [
+          { label: "Tecnología", value: "AGM" },
+          { label: "Grupo", value: "L4" },
+          { label: "N° de placas", value: "17" },
+        ],
+      },
+      {
+        group: "Normativa",
+        rows: [
+          { label: "Amperaje (C20)", value: "80 Ah" },
+          { label: "CCA (SAE)", value: "800 A" },
+          { label: "RC", value: "140" },
+        ],
+      },
+      {
+        group: "Dimensiones y peso",
+        rows: [
+          { label: "Largo", value: "31.5 cm" },
+          { label: "Ancho", value: "17.5 cm" },
+          { label: "Altura", value: "19 cm" },
+          { label: "Peso", value: "23.1 kg" },
+        ],
+      },
+    ],
+    pdfUrl: "/PDF/GLOBAL/AGM/AGM L4.pdf",
+  },
+  {
+    id: 64,
+    images: [
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-R4/80 R4 AGM 4.png",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-R4/80 R4 AGM 5.png",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-R4/80 R4 AGM 3.png",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-R4/80 R4 AGM 2.png",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-80-R4/80 R4 AGM 1.png",
+    ],
+    specsImage: "/PRODUCTOS/GLOBAL/AGM/AGM-80-R4/MedidaAGM80R4.webp",
+    sku: "GLOBAL AGM L4R",
+    specs: "12V • 80Ah • 800A CCA",
+    price: 1450,
+    oldPrice: 1500,
+    title: "GLOBAL AGM L4R",
+    titleParts: { brand: "GLOBAL AGM", model: "L4R" },
+    description: `Batería AGM con fibra de vidrio absorbente, ideal para vehículos premium, Start-Stop exigente y alto consumo eléctrico.`,
+    badges: ["18 meses de garantía", "OE Quality", "Start Stop", "Hecho en Corea"],
+    breadcrumbs: "GLOBAL AGM • AGM • GLOBAL AGM L4R",
+    specsGroups: [
+      {
+        group: "Información técnica",
+        rows: [
+          { label: "Tecnología", value: "AGM" },
+          { label: "Grupo", value: "L4R" },
+          { label: "N° de placas", value: "17" },
+        ],
+      },
+      {
+        group: "Normativa",
+        rows: [
+          { label: "Amperaje (C20)", value: "80 Ah" },
+          { label: "CCA (SAE)", value: "800 A" },
+          { label: "RC", value: "140" },
+        ],
+      },
+      {
+        group: "Dimensiones y peso",
+        rows: [
+          { label: "Largo", value: "31.5 cm" },
+          { label: "Ancho", value: "17.5 cm" },
+          { label: "Altura", value: "19 cm" },
+          { label: "Peso", value: "23.1 kg" },
+        ],
+      },
+    ],
+    pdfUrl: "/PDF/GLOBAL/AGM/AGM L4R.pdf",
+  },
+  {
+    id: 65,
+    images: [
+      "/PRODUCTOS/GLOBAL/AGM/AGM-92-L5/AGM_0003s_0011_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-92-L5/AGM_0003s_0010_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-92-L5/AGM_0003s_0008_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-92-L5/AGM_0003s_0009_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-92-L5/AGM_0003s_0007_Grupo 2.jpg",
+    ],
+    specsImage: "/PRODUCTOS/GLOBAL/AGM/AGM-92-L5/MedidaAGM92L5.webp",
+    sku: "GLOBAL AGM L5",
+    specs: "12V • 92Ah • 850A CCA",
+    price: 1550,
+    oldPrice: 1600,
+    title: "GLOBAL AGM L5",
+    titleParts: { brand: "GLOBAL AGM", model: "L5" },
+    description: `Batería AGM con fibra de vidrio absorbente, ideal para vehículos premium, Start-Stop exigente y alto consumo eléctrico.`,
+    badges: ["18 meses de garantía", "OE Quality", "Start Stop", "Hecho en Corea"],
+    breadcrumbs: "GLOBAL AGM • AGM • GLOBAL AGM L5",
+    specsGroups: [
+      {
+        group: "Información técnica",
+        rows: [
+          { label: "Tecnología", value: "AGM" },
+          { label: "Grupo", value: "L5" },
+          { label: "N° de placas", value: "19" },
+        ],
+      },
+      {
+        group: "Normativa",
+        rows: [
+          { label: "Amperaje (C20)", value: "92 Ah" },
+          { label: "CCA (SAE)", value: "850 A" },
+          { label: "RC", value: "160" },
+        ],
+      },
+      {
+        group: "Dimensiones y peso",
+        rows: [
+          { label: "Largo", value: "35.3 cm" },
+          { label: "Ancho", value: "17.5 cm" },
+          { label: "Altura", value: "19 cm" },
+          { label: "Peso", value: "26.7 kg" },
+        ],
+      },
+    ],
+    pdfUrl: "/PDF/GLOBAL/AGM/AGM L5.pdf",
+  },
+  {
+    id: 66,
+    images: [
+      "/PRODUCTOS/GLOBAL/AGM/AGM-105-L6/AGM_0003s_0003_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-105-L6/AGM_0003s_0004_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-105-L6/AGM_0003s_0002_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-105-L6/AGM_0003s_0001_Grupo 2.jpg",
+      "/PRODUCTOS/GLOBAL/AGM/AGM-105-L6/AGM_0003s_0000_Grupo 2.jpg",
+    ],
+    specsImage: "/PRODUCTOS/GLOBAL/AGM/AGM-105-L6/MedidaAGM105L6.webp",
+    sku: "GLOBAL AGM L6",
+    specs: "12V • 105Ah • 950A CCA",
+    price: 1650,
+    oldPrice: 1700,
+    title: "GLOBAL AGM L6",
+    titleParts: { brand: "GLOBAL AGM", model: "L6" },
+    description: `Batería AGM con fibra de vidrio absorbente, ideal para vehículos premium, Start-Stop exigente y alto consumo eléctrico.`,
+    badges: ["18 meses de garantía", "OE Quality", "Start Stop", "Hecho en Corea"],
+    breadcrumbs: "GLOBAL AGM • AGM • GLOBAL AGM L6",
+    specsGroups: [
+      {
+        group: "Información técnica",
+        rows: [
+          { label: "Tecnología", value: "AGM" },
+          { label: "Grupo", value: "L6" },
+          { label: "N° de placas", value: "-" },
+        ],
+      },
+      {
+        group: "Normativa",
+        rows: [
+          { label: "Amperaje (C20)", value: "105 Ah" },
+          { label: "CCA (SAE)", value: "950 A" },
+          { label: "RC", value: "180" },
+        ],
+      },
+      {
+        group: "Dimensiones y peso",
+        rows: [
+          { label: "Largo", value: "39.4 cm" },
+          { label: "Ancho", value: "17.5 cm" },
+          { label: "Altura", value: "19 cm" },
+          { label: "Peso", value: "29.7 kg" },
+        ],
+      },
+    ],
+    pdfUrl: "/PDF/GLOBAL/AGM/AGM L6.pdf",
+  },
+];

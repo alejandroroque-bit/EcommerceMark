@@ -1,0 +1,16 @@
+import { createClient } from "@supabase/supabase-js";
+
+const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+
+export const supabase =
+  url && key ? createClient(url, key, { auth: { persistSession: false } }) : null;
+
+export function getSupabase() {
+  if (!supabase) {
+    throw new Error(
+      "Supabase no configurado. Define NEXT_PUBLIC_SUPABASE_URL y NEXT_PUBLIC_SUPABASE_ANON_KEY"
+    );
+  }
+  return supabase;
+}
